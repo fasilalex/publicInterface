@@ -82,7 +82,7 @@ I have taught the following university courses:
 
 - 🐙 GitHub: [github.com/Fasilalex](https://github.com/fasilalex)  
 - 📧 Email: 'fasilbest06@gmail.com', 'fasil.a@wldu.edu.et' 
-- 📄 **Download my full CV** – [Fasil_Alemu_CV.pdf](Fasil_biography.pdf)  
+- 📄 **Download my full CV** – [Fasil_Alemu_CV.pdf](Fasil_Alemu_CV_pro.pdf)  
 
 ---
 
